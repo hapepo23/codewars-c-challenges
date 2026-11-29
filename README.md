@@ -255,6 +255,7 @@ The code I released here into the public domain may appear in third-party projec
 1. [<7 kyu> Anagram Detection](https://www.codewars.com/kata/529eef7a9194e0cbc1000255) - Solution: [is_anagram.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/is_anagram.c)
 1. [<7 kyu> Array Leaders](https://www.codewars.com/kata/5a651865fd56cb55760000e0) - Solution: [array_leaders.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/array_leaders.c)
 1. [<7 kyu> BAD Hash - String to Int](https://www.codewars.com/kata/596d93bd9b6a5df4de000049) - Solution: [bad_hash.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/bad_hash.c)
+1. [<7 kyu> BASH commands: Wildcards I](https://www.codewars.com/kata/592dd97fdc403b877e0000c7) - Solution: [bash_wildcards_1.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/bash_wildcards_1.c)
 1. [<7 kyu> Binary Addition](https://www.codewars.com/kata/551f37452ff852b7bd000139) - Solution: [binary_addition.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/binary_addition.c)
 1. [<7 kyu> Categorize New Member](https://www.codewars.com/kata/5502c9e7b3216ec63c0001aa) - Solution: [categorize_new_member.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/categorize_new_member.c)
 1. [<7 kyu> "Center yourself", says the monk.](https://www.codewars.com/kata/596b8a3fc4cb1de46b000001) - Solution: [center_yourself.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/center_yourself.c)
