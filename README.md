@@ -295,6 +295,7 @@ The code I released here into the public domain may appear in third-party projec
 1. [<7 kyu> Get the Middle Character](https://www.codewars.com/kata/56747fd5cb988479af000028) - Solution: [get_middle_character.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/get_middle_character.c)
 1. [<7 kyu> Highest and Lowest](https://www.codewars.com/kata/554b4ac871d6813a03000035) - Solution: [high_and_low.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/high_and_low.c)
 1. [<7 kyu> How Many Lonely Letters?](https://www.codewars.com/kata/69cda5b85599f307742ce70a) - Solution: [how_many_lonely_letters.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/how_many_lonely_letters.c)
+1. [<7 kyu> Indexed capitalization](https://www.codewars.com/kata/59cfc09a86a6fdf6df0000f1) - Solution: [indexed_capitalization.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/indexed_capitalization.c)
 1. [<7 kyu> Is this a triangle?](https://www.codewars.com/kata/56606694ec01347ce800001b) - Solution: [is_triangle.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/is_triangle.c)
 1. [<7 kyu> Jaden Casing Strings](https://www.codewars.com/kata/5390bac347d09b7da40006f6) - Solution: [jaden_casing_strings.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/jaden_casing_strings.c)
 1. [<7 kyu> Love vs friendship](https://www.codewars.com/kata/59706036f6e5d1e22d000016) - Solution: [love_vs_friendship.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/love_vs_friendship.c)
