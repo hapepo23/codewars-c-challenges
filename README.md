@@ -335,6 +335,7 @@ The code I released here into the public domain may appear in third-party projec
 1. [<7 kyu> Sum of all arguments](https://www.codewars.com/kata/540c33513b6532cd58000259) - Solution: [sum_of_all_arguments.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/sum_of_all_arguments.c)
 1. [<7 kyu> Sum of integers in string](https://www.codewars.com/kata/598f76a44f613e0e0b000026) - Solution: [sum_of_integers_in_string.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/sum_of_integers_in_string.c)
 1. [<7 kyu> Sum of two lowest positive integers](https://www.codewars.com/kata/558fc85d8fd1938afb000014) - Solution: [sum_two_smallest_numbers.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/sum_two_smallest_numbers.c)
+1. [<7 kyu> ToLeetSpeak](https://www.codewars.com/kata/57c1ab3949324c321600013f) - Solution: [to_leet_speak.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/to_leet_speak.c)
 1. [<7 kyu> Triangle area](https://www.codewars.com/kata/59bd84b8a0640e7c49002398) - Solution: [triangle_area.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/triangle_area.c)
 1. [<7 kyu> TV Remote](https://www.codewars.com/kata/5a5032f4fd56cb958e00007a) - Solution: [tv_remote.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/tv_remote.c)
 1. [<7 kyu> Two Oldest Ages](https://www.codewars.com/kata/511f11d355fe575d2c000001) - Solution: [two_oldest_ages.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/two_oldest_ages.c)
