@@ -66,6 +66,7 @@ The code I released here into the public domain may appear in third-party projec
 1. [<4 kyu> Ranking Poker Hands](https://www.codewars.com/kata/5739174624fc28e188000465) - Solution: [ranking_poker_hands.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/ranking_poker_hands.c)
 1. [<4 kyu> Rectangle Rotation](https://www.codewars.com/kata/5886e082a836a691340000c3) - Solution: [rectangle_rotation.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/rectangle_rotation.c)
 1. [<4 kyu> Roman Numerals Helper](https://www.codewars.com/kata/51b66044bce5799a7f000003) - Solution: [roman_num_helper.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/roman_num_helper.c)
+1. [<4 kyu> Smallest possible sum](https://www.codewars.com/kata/52f677797c461daaf7000740) - Solution: [smallest_possible_sum.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/smallest_possible_sum.c)
 1. [<4 kyu> Snail](https://www.codewars.com/kata/521c2db8ddc89b9b7a0000c1) - Solution: [snail_sort.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/snail_sort.c)
 1. [<4 kyu> Square into Squares. Protect trees!](https://www.codewars.com/kata/54eb33e5bc1a25440d000891) - Solution: [square_into_squares.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/square_into_squares.c)
 1. [<4 kyu> Strings Mix](https://www.codewars.com/kata/5629db57620258aa9d000014) - Solution: [strings_mix.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/strings_mix.c)
