@@ -243,6 +243,7 @@ The code I released here into the public domain may appear in third-party projec
 1. [<6 kyu> Valid Phone Number](https://www.codewars.com/kata/525f47c79f2f25a4db000025) - Solution: [valid_phone_number.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/valid_phone_number.c)
 1. [<6 kyu> WeIrD StRiNg CaSe](https://www.codewars.com/kata/52b757663a95b11b3d00062d) - Solution: [weird_string_case.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/weird_string_case.c)
 1. [<6 kyu> Well efficiency calculator](https://www.codewars.com/kata/5649b9f069dacef88400005e) - Solution: [well_efficiency_calculator.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/well_efficiency_calculator.c)
+1. [<6 kyu> What century is it?](https://www.codewars.com/kata/52fb87703c1351ebd200081f) - Solution: [what_century.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/what_century.c)
 1. [<6 kyu> Which day of the week does this date fall on?](https://www.codewars.com/kata/6908e2f710e75a2349b0e75b) - Solution: [find_date.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/find_date.c)
 1. [<6 kyu> Who likes it?](https://www.codewars.com/kata/5266876b8f4bf2da9b000362) - Solution: [who_likes_it.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/who_likes_it.c)
 1. [<6 kyu> Word a10n (abbreviation)](https://www.codewars.com/kata/5375f921003bf62192000746) - Solution: [word_a10n.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/word_a10n.c)
