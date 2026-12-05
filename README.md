@@ -358,6 +358,7 @@ The code I released here into the public domain may appear in third-party projec
 1. [<8 kyu> Do you speak "English"?](https://www.codewars.com/kata/58dbdccee5ee8fa2f9000058) - Solution: [do_you_speak_english.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/do_you_speak_english.c)
 1. [<8 kyu> Grasshopper - Summation](https://www.codewars.com/kata/55d24f55d7dd296eb9000030) - Solution: [grasshopper_summation.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/grasshopper_summation.c)
 1. [<8 kyu> Hex to Decimal](https://www.codewars.com/kata/57a4d500e298a7952100035d) - Solution: [hex_to_decimal.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/hex_to_decimal.c)
+1. [<8 kyu> Miles per gallon to kilometers per liter](https://www.codewars.com/kata/557b5e0bddf29d861400005d) - Solution: [mpg_to_kpl.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/mpg_to_kpl.c)
 1. [<8 kyu> Price of Mangoes](https://www.codewars.com/kata/57a77726bb9944d000000b06) - Solution: [price_of_mangoes.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/price_of_mangoes.c)
 1. [<8 kyu> Reversed Strings](https://www.codewars.com/kata/5168bb5dfe9a00b126000018) - Solution: [string_reverse.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/string_reverse.c)
 1. [<8 kyu> SpeedCode #2 - Array Madness](https://www.codewars.com/kata/56ff6a70e1a63ccdfa0001b1) - Solution: [array_madness.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/array_madness.c)
