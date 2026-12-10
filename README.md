@@ -259,6 +259,7 @@ The code I released here into the public domain may appear in third-party projec
 1. [<7 kyu> All Star Code Challenge #16](https://www.codewars.com/kata/586566b773bd9cbe2b000013) - Solution: [first_letter_that_appears_only_once.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/first_letter_that_appears_only_once.c)
 1. [<7 kyu> Alphabetically ordered](https://www.codewars.com/kata/5a8059b1fd577709860000f6) - Solution: [is_ordered.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/is_ordered.c)
 1. [<7 kyu> Anagram Detection](https://www.codewars.com/kata/529eef7a9194e0cbc1000255) - Solution: [is_anagram.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/is_anagram.c)
+1. [<7 kyu> Are the numbers in order?](https://www.codewars.com/kata/56b7f2f3f18876033f000307) - Solution: [check_in_asc_order.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/check_in_asc_order.c)
 1. [<7 kyu> Array Leaders](https://www.codewars.com/kata/5a651865fd56cb55760000e0) - Solution: [array_leaders.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/array_leaders.c)
 1. [<7 kyu> BAD Hash - String to Int](https://www.codewars.com/kata/596d93bd9b6a5df4de000049) - Solution: [bad_hash.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/bad_hash.c)
 1. [<7 kyu> BASH commands: Wildcards I](https://www.codewars.com/kata/592dd97fdc403b877e0000c7) - Solution: [bash_wildcards_1.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/bash_wildcards_1.c)
