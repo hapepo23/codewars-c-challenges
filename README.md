@@ -343,6 +343,7 @@ The code I released here into the public domain may appear in third-party projec
 1. [<7 kyu> Square Every Digit](https://www.codewars.com/kata/546e2562b03326a88e000020) - Solution: [square_digits.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/square_digits.c)
 1. [<7 kyu> Stalin Sort](https://www.codewars.com/kata/699af631058f5c12b04f4efe) - Solution: [stalin_sort.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/stalin_sort.c)
 1. [<7 kyu> String ends with?](https://www.codewars.com/kata/51f2d1cafc9c0f745c00037d) - Solution: [string_ends_with.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/string_ends_with.c)
+1. [<7 kyu> Suitcase packing](https://www.codewars.com/kata/5c556845d7e0334c74698706) - Solution: [suitcase_packing.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/suitcase_packing.c)
 1. [<7 kyu> Sum it continuously](https://www.codewars.com/kata/59b44d00bf10a439dd00006f) - Solution: [sum_it_continuously.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/sum_it_continuously.c)
 1. [<7 kyu> Sum of all arguments](https://www.codewars.com/kata/540c33513b6532cd58000259) - Solution: [sum_of_all_arguments.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/sum_of_all_arguments.c)
 1. [<7 kyu> Sum of integers in string](https://www.codewars.com/kata/598f76a44f613e0e0b000026) - Solution: [sum_of_integers_in_string.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/sum_of_integers_in_string.c)
