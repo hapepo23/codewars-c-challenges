@@ -149,6 +149,7 @@ The code I released here into the public domain may appear in third-party projec
 1. [<6 kyu> Can You OOP in C? - Information Hiding](https://www.codewars.com/kata/5a2b86ce1f7f7052b800006d) - Solution: [oop_in_c_information_hiding.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/oop_in_c_information_hiding.c)
 1. [<6 kyu> Clock in Mirror](https://www.codewars.com/kata/56548dad6dae7b8756000037) - Solution: [clock_in_mirror.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/clock_in_mirror.c)
 1. [<6 kyu> Cogs Gearnetwork](https://www.codewars.com/kata/6a1170dbe815a63a8eabd1d4) - Solution: [cogs_gearnetwork.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/cogs_gearnetwork.c)
+1. [<6 kyu> Collatz](https://www.codewars.com/kata/5286b2e162056fd0cb000c20) - Solution: [collatz.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/collatz.c)
 1. [<6 kyu> Continued Fraction](https://www.codewars.com/kata/660e5631b673a8004b71d208) - Solution: [continued_fraction.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/continued_fraction.c)
 1. [<6 kyu> Convert ISBN-10 to ISBN-13](https://www.codewars.com/kata/61ce25e92ca4fb000f689fb0) - Solution: [convert_isbn10_to_isbn13.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/convert_isbn10_to_isbn13.c)
 1. [<6 kyu> Count characters in your string](https://www.codewars.com/kata/52efefcbcdf57161d4000091) - Solution: [count_characters.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/count_characters.c)
