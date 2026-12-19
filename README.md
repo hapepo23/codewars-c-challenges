@@ -186,6 +186,7 @@ The code I released here into the public domain may appear in third-party projec
 1. [<6 kyu> Fun with lists: filter](https://www.codewars.com/kata/582041237df353e01d000084) - Solution: [fun_with_lists_filter.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/fun_with_lists_filter.c)
 1. [<6 kyu> Fun with lists: map](https://www.codewars.com/kata/58259d9062cfb45e1a00006b) - Solution: [fun_with_lists_map.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/fun_with_lists_map.c)
 1. [<6 kyu> Give me a Diamond](https://www.codewars.com/kata/5503013e34137eeeaa001648) - Solution: [give_me_a_diamond.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/give_me_a_diamond.c)
+1. [<6 kyu> Goldbach's Conjecture](https://www.codewars.com/kata/537ba77315ddd92659000fec) - Solution: [goldbachs_conjecture.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/goldbachs_conjecture.c)
 1. [<6 kyu> Grill it!](https://www.codewars.com/kata/595b3f0ad26b2d817400002a) - Solution: [grill_it.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/grill_it.c)
 1. [<6 kyu> Guess the number!](https://www.codewars.com/kata/5452113c699b538c18000b01) - Solution: [guess_the_number.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/guess_the_number.c)
 1. [<6 kyu> Hamming Distance](https://www.codewars.com/kata/58a6af7e8c08b1e9c40001c1) - Solution: [hamming_distance.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/hamming_distance.c)
