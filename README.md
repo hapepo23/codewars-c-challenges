@@ -343,6 +343,7 @@ The code I released here into the public domain may appear in third-party projec
 1. [<7 kyu> Shadok's way to count](https://www.codewars.com/kata/6b00d45ad1103df1762bded3) - Solution: [shadoks_way_to_count.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/shadoks_way_to_count.c)
 1. [<7 kyu> Shift Left](https://www.codewars.com/kata/5bdc191306a8a678f6000187) - Solution: [shift_left.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/shift_left.c)
 1. [<7 kyu> Shortest direction on circle](https://www.codewars.com/kata/686fd320adc800ab627089c2) - Solution: [shortest_direction_on_circle.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/shortest_direction_on_circle.c)
+1. [<7 kyu> Simple letter removal](https://www.codewars.com/kata/5b728f801db5cec7320000c7) - Solution: [simple_letter_removal.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/simple_letter_removal.c)
 1. [<7 kyu> Simple string reversal II](https://www.codewars.com/kata/5a8d1c82373c2e099d0000ac) - Solution: [reverse_between.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/reverse_between.c)
 1. [<7 kyu> Smart Log Formatter](https://www.codewars.com/kata/6ab3da4db0d8c965cd93923e) - Solution: [smart_log_formatter.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/smart_log_formatter.c)
 1. [<7 kyu> Sorting the Odd way!](https://www.codewars.com/kata/57fb79784e2d0639c9000066) - Solution: [sorting_the_odd_way.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/sorting_the_odd_way.c)
