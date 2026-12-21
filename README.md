@@ -292,6 +292,7 @@ The code I released here into the public domain may appear in third-party projec
 1. [<7 kyu> Don't give me five!](https://www.codewars.com/kata/5813d19765d81c592200001a) - Solution: [dont_give_me_five.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/dont_give_me_five.c)
 1. [<7 kyu> Even and Odd!](https://www.codewars.com/kata/594adadee075005308000122) - Solution: [even_and_odd.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/even_and_odd.c)
 1. [<7 kyu> Every possible sum of two digits](https://www.codewars.com/kata/5b4e474305f04bea11000148) - Solution: [every_possible_sum_of_two_digits.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/every_possible_sum_of_two_digits.c)
+1. [<7 kyu> Filter the number](https://www.codewars.com/kata/55b051fac50a3292a9000025) - Solution: [filter_the_number.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/filter_the_number.c)
 1. [<7 kyu> Filter unused digits](https://www.codewars.com/kata/55de6173a8fbe814ee000061) - Solution: [filter_unused_digits.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/filter_unused_digits.c)
 1. [<7 kyu> Find Screen Size](https://www.codewars.com/kata/5bbd279c8f8bbd5ee500000f) - Solution: [find_screen_size.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/find_screen_size.c)
 1. [<7 kyu> Find the calculation type](https://www.codewars.com/kata/5aca48db188ab3558e0030fa) - Solution: [find_the_calculation_type.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/find_the_calculation_type.c)
