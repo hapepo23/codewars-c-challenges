@@ -383,6 +383,7 @@ The code I released here into the public domain may appear in third-party projec
 1. [<8 kyu> Miles per gallon to kilometers per liter](https://www.codewars.com/kata/557b5e0bddf29d861400005d) - Solution: [mpg_to_kpl.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/mpg_to_kpl.c)
 1. [<8 kyu> Price of Mangoes](https://www.codewars.com/kata/57a77726bb9944d000000b06) - Solution: [price_of_mangoes.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/price_of_mangoes.c)
 1. [<8 kyu> Reversed Strings](https://www.codewars.com/kata/5168bb5dfe9a00b126000018) - Solution: [string_reverse.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/string_reverse.c)
+1. [<8 kyu> Simple Fun #1: Seats in Theater](https://www.codewars.com/kata/588417e576933b0ec9000045) - Solution: [seats_in_theater.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/seats_in_theater.c)
 1. [<8 kyu> SpeedCode #2 - Array Madness](https://www.codewars.com/kata/56ff6a70e1a63ccdfa0001b1) - Solution: [array_madness.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/array_madness.c)
 1. [<8 kyu> Square(n) Sum](https://www.codewars.com/kata/515e271a311df0350d00000f) - Solution: [square_sum.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/square_sum.c)
 1. [<8 kyu> Switch it Up!](https://www.codewars.com/kata/5808dcb8f0ed42ae34000031) - Solution: [switch_it_up.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/switch_it_up.c)
