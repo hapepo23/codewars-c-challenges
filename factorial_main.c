@@ -19,7 +19,7 @@ static void print_uint128(unsigned __int128 n) {
     putchar(buf[i]);
 }
 
-unsigned __int128 parse_uint128(const char* s) {
+static unsigned __int128 parse_uint128(const char* s) {
   unsigned __int128 n = 0;
   while (*s >= '0' && *s <= '9')
     n = n * 10 + (*s++ - '0');
