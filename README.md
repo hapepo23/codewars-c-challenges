@@ -372,6 +372,7 @@ The code I released here into the public domain may appear in third-party projec
 1. [<7 kyu> Vowel Count](https://www.codewars.com/kata/54ff3102c1bad923760001f3) - Solution: [get_count.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/get_count.c)
 1. [<7 kyu> You Got Change?](https://www.codewars.com/kata/5966f6343c0702d1dc00004c) - Solution: [you_got_change.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/you_got_change.c)
 1. [<8 kyu> Area of a Square](https://www.codewars.com/kata/5748838ce2fab90b86001b1a) - Solution: [area_of_a_square.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/area_of_a_square.c)
+1. [<8 kyu> Battery Bars](https://www.codewars.com/kata/6ad649de715eb5f5359a7e62) - Solution: [battery_bars.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/battery_bars.c)
 1. [<8 kyu> Collinearity](https://www.codewars.com/kata/65ba420888906c1f86e1e680) - Solution: [collinearity.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/collinearity.c)
 1. [<8 kyu> Convert a Boolean to a String](https://www.codewars.com/kata/551b4501ac0447318f0009cd) - Solution: [boolean_to_string.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/boolean_to_string.c)
 1. [<8 kyu> Convert a string to an array](https://www.codewars.com/kata/57e76bc428d6fbc2d500036d) - Solution: [convert_string_to_array.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/convert_string_to_array.c)
