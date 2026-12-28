@@ -103,6 +103,7 @@ The code I released here into the public domain may appear in third-party projec
 1. [<5 kyu> Land perimeter](https://www.codewars.com/kata/5839c48f0cf94640a20001d3) - Solution: [land_perimeter.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/land_perimeter.c)
 1. [<5 kyu> Last digit of a large number](https://www.codewars.com/kata/5511b2f550906349a70004e1) - Solution: [last_digit_of_large_number.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/last_digit_of_large_number.c)
 1. [<5 kyu> Least Common Multiple](https://www.codewars.com/kata/5259acb16021e9d8a60010af) - Solution: [least_common_multiple.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/least_common_multiple.c)
+1. [<5 kyu> Ludic numbers](https://www.codewars.com/kata/5d06b607e1021600183f64f7) - Solution: [ludic_numbers.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/ludic_numbers.c)
 1. [<5 kyu> Maximum subarray sum](https://www.codewars.com/kata/54521e9ec8e60bc4de000d6c) - Solution: [maximum_subarray_sum.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/maximum_subarray_sum.c)
 1. [<5 kyu> Mean Square Error](https://www.codewars.com/kata/51edd51599a189fe7f000015) - Solution: [mean_square_error.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/mean_square_error.c)
 1. [<5 kyu> Merged String Checker](https://www.codewars.com/kata/54c9fcad28ec4c6e680011aa) - Solution: [merged_string_checker.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/merged_string_checker.c)
