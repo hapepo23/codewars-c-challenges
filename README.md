@@ -387,6 +387,7 @@ The code I released here into the public domain may appear in third-party projec
 1. [<8 kyu> Is he gonna survive?](https://www.codewars.com/kata/59ca8246d751df55cc00014c) - Solution: [is_he_gonna_survive.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/is_he_gonna_survive.c)
 1. [<8 kyu> Miles per gallon to kilometers per liter](https://www.codewars.com/kata/557b5e0bddf29d861400005d) - Solution: [mpg_to_kpl.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/mpg_to_kpl.c)
 1. [<8 kyu> Price of Mangoes](https://www.codewars.com/kata/57a77726bb9944d000000b06) - Solution: [price_of_mangoes.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/price_of_mangoes.c)
+1. [<8 kyu> Quadrants](https://www.codewars.com/kata/643af0fa9fa6c406b47c5399) - Solution: [quadrants.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/quadrants.c)
 1. [<8 kyu> Reversed Strings](https://www.codewars.com/kata/5168bb5dfe9a00b126000018) - Solution: [string_reverse.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/string_reverse.c)
 1. [<8 kyu> Simple Fun #1: Seats in Theater](https://www.codewars.com/kata/588417e576933b0ec9000045) - Solution: [seats_in_theater.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/seats_in_theater.c)
 1. [<8 kyu> SpeedCode #2 - Array Madness](https://www.codewars.com/kata/56ff6a70e1a63ccdfa0001b1) - Solution: [array_madness.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/array_madness.c)
