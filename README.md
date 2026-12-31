@@ -338,6 +338,7 @@ The code I released here into the public domain may appear in third-party projec
 1. [<7 kyu> Move 10](https://www.codewars.com/kata/57cf50a7eca2603de0000090) - Solution: [move_10.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/move_10.c)
 1. [<7 kyu> Nth Smallest Element](https://www.codewars.com/kata/5a512f6a80eba857280000fc) - Solution: [nth_smallest_element.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/nth_smallest_element.c)
 1. [<7 kyu> Number Of Occurrences](https://www.codewars.com/kata/52829c5fe08baf7edc00122b) - Solution: [number_of_occurrences.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/number_of_occurrences.c)
+1. [<7 kyu> Odder Than the Rest](https://www.codewars.com/kata/5983cba828b2f1fd55000114) - Solution: [odder_than_the_rest.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/odder_than_the_rest.c)
 1. [<7 kyu> Password entropy](https://www.codewars.com/kata/6a1f03fac18f58f98ad9d21a) - Solution: [password_entropy.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/password_entropy.c)
 1. [<7 kyu> Possibilities Array](https://www.codewars.com/kata/59b710ed70a3b7dd8f000027) - Solution: [possibilities_array.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/possibilities_array.c)
 1. [<7 kyu> Product Array](https://www.codewars.com/kata/5a905c2157c562994900009d) - Solution: [product_array.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/product_array.c)
