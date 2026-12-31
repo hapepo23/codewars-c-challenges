@@ -380,6 +380,7 @@ The code I released here into the public domain may appear in third-party projec
 1. [<7 kyu> Validate a PIN code](https://www.codewars.com/kata/55f8a9c06c018a0d6e000132) - Solution: [validate_pin_code.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/validate_pin_code.c)
 1. [<7 kyu> Vowel Count](https://www.codewars.com/kata/54ff3102c1bad923760001f3) - Solution: [get_count.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/get_count.c)
 1. [<7 kyu> You Got Change?](https://www.codewars.com/kata/5966f6343c0702d1dc00004c) - Solution: [you_got_change.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/you_got_change.c)
+1. [<8 kyu> Alphabet grid](https://www.codewars.com/kata/6b1ed115ca05ad29d29601ed) - Solution: [alphabet_grid.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/alphabet_grid.c)
 1. [<8 kyu> Area of a Square](https://www.codewars.com/kata/5748838ce2fab90b86001b1a) - Solution: [area_of_a_square.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/area_of_a_square.c)
 1. [<8 kyu> Battery Bars](https://www.codewars.com/kata/6ad649de715eb5f5359a7e62) - Solution: [battery_bars.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/battery_bars.c)
 1. [<8 kyu> Collinearity](https://www.codewars.com/kata/65ba420888906c1f86e1e680) - Solution: [collinearity.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/collinearity.c)
