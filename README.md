@@ -334,6 +334,7 @@ The code I released here into the public domain may appear in third-party projec
 1. [<7 kyu> Maximum Triplet Sum](https://www.codewars.com/kata/5aa1bcda373c2eb596000112) - Solution: [maximum_triplet_sum.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/maximum_triplet_sum.c)
 1. [<7 kyu> Mew Cipher](https://www.codewars.com/kata/671bd5419ea261fbb8d0a0ca) - Solution: [mew_cipher.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/mew_cipher.c)
 1. [<7 kyu> Minimize Sum Of Array](https://www.codewars.com/kata/5a523566b3bfa84c2e00010b) - Solution: [minimize_sum_of_array.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/minimize_sum_of_array.c)
+1. [<7 kyu> MOD 256 without the MOD operator](https://www.codewars.com/kata/581e1d083a4820eb4f00004f) - Solution: [mod_256_without_mod_operator.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/mod_256_without_mod_operator.c)
 1. [<7 kyu> Monotone travel](https://www.codewars.com/kata/54466996990c921f90000d61) - Solution: [monotone_travel.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/monotone_travel.c)
 1. [<7 kyu> Most Likely](https://www.codewars.com/kata/56644a421b7c94c622000056) - Solution: [most_likely.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/most_likely.c)
 1. [<7 kyu> Move 10](https://www.codewars.com/kata/57cf50a7eca2603de0000090) - Solution: [move_10.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/move_10.c)
