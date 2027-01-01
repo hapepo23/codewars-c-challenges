@@ -267,6 +267,7 @@ The code I released here into the public domain may appear in third-party projec
 1. [<6 kyu> Write Number in Expanded Form](https://www.codewars.com/kata/5842df8ccbd22792a4000245) - Solution: [expanded_form.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/expanded_form.c)
 1. [<6 kyu> Your order, please](https://www.codewars.com/kata/55c45be3b2079eccff00010f) - Solution: [order_words.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/order_words.c)
 1. [<6 kyu> zipWith](https://www.codewars.com/kata/5825792ada030e9601000782) - Solution: [zip_with.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/zip_with.c)
+1. [<7 kyu> 16+18=214](https://www.codewars.com/kata/5effa412233ac3002a9e471d) - Solution: [sum_16_plus_18_equals_214.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/sum_16_plus_18_equals_214.c)
 1. [<7 kyu> Adding Arrays](https://www.codewars.com/kata/59778cb1b061e877c50000cc) - Solution: [adding_arrays.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/adding_arrays.c)
 1. [<7 kyu> Age in days](https://www.codewars.com/kata/5803753aab6c2099e600000e) - Solution: [age_in_days.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/age_in_days.c)
 1. [<7 kyu> All Inclusive?](https://www.codewars.com/kata/5700c9acc1555755be00027e) - Solution: [all_inclusive.c](https://github.com/hapepo23/codewars-c-challenges/blob/master/all_inclusive.c)
